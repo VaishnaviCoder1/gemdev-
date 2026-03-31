@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profusion</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <nav class="navbar navbar-expand-lg bg-light py-3" style="position: sticky; top: -1%;">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold fs-3" href="#">
+       <img src="https://themewagon.github.io/Profusion/images/logo.png" alt="">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+
+        <ul class="navbar-nav mx-auto fw-semibold">
+          <li class="nav-item"><a class="nav-link text-danger" href="#">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+          <li class="nav-item"><a class="nav-link" href="#service">SERVICES</a></li>
+          <li class="nav-item"><a class="nav-link" href="#client">CLIENT</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contect">CONTACT US</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-3">
+          <i class="bi bi-person fs-5"></i>
+          <i class="bi bi-search fs-5"></i>
+          <a href="#" class="btn btn-danger rounded-pill px-4">
+            <i class="bi bi-telephone-fill"></i> Call : +1234567890
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= SLIDER SECTION ================= -->
+
+  <section class="vh-100">
+
+    <div id="mainSlider" class="carousel slide carousel-fade h-100" data-bs-ride="carousel">
+
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="0" class="active bg-danger"></button>
+        <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#mainSlider" data-bs-slide-to="2"></button>
+      </div>
+
+      <div class="carousel-inner h-100">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active h-100">
+          <img src="https://themewagon.github.io/Profusion/images/banner-img.png"
+            class="d-block w-100 h-100 object-fit-cover" alt="slide">
+
+          <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+
+            <h1 class="display-1 fw-bold text-dark">STAR DANCE</h1>
+
+            <a href="#" class="btn btn-danger rounded-pill px-5 py-3 mt-4">
+              READ MORE
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item h-100">
+          <img src="https://themewagon.github.io/Profusion/images/banner-img.png"
+            class="d-block w-100 h-100 object-fit-cover" alt="slide">
+
+          <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+            <h1 class="display-1 fw-bold text-dark">STAR DANCE</h1>
+            <a href="#" class="btn btn-danger rounded-pill px-5 py-3 mt-4">
+              READ MORE
+            </a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item h-100">
+          <img src="https://themewagon.github.io/Profusion/images/banner-img.png"
+            class="d-block w-100 h-100 object-fit-cover" alt="slide">
+
+          <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+            <h1 class="display-1 fw-bold text-dark">STAR DANCE</h1>
+            <a href="#" class="btn btn-danger rounded-pill px-5 py-3 mt-4">
+              READ MORE
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+<br><br><br>
+  <!-- OUR CLASSES SECTION -->
+
+  <section class="py-5 text-center text-white" style="background: linear-gradient(to right, #f27059, #f9b233);" id="service">
+
+    <div class="container py-5">
+
+      <h1 class="fw-bold mb-5">OUR CLASSES</h1>
+
+      <div class="row justify-content-center align-items-center g-5">
+
+        <!-- Left Card -->
+        <div class="col-lg-4 col-md-6">
+
+          <div class="card bg-transparent border-0 text-center">
+
+            <div class="mx-auto rounded-circle bg-dark d-flex align-items-center justify-content-center shadow"
+              style="width:220px;height:220px; transition:0.3s;"
+              onmouseover="this.classList.remove('bg-dark');this.classList.add('bg-white');"
+              onmouseout="this.classList.remove('bg-white');this.classList.add('bg-dark');">
+
+              <img src="https://themewagon.github.io/Profusion/images/img-1.png"
+                class="img-fluid rounded-circle p-4" alt="">
+
+            </div>
+
+            <div class="mt-4">
+              <h4 class="fw-bold">STYLE</h4>
+              <h4 class="fw-bold">DANCE</h4>
+              <a href="#" class="btn btn-dark rounded-pill px-4 mt-3">READ MORE</a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Center Card (Big One) -->
+        <div class="col-lg-4 col-md-6">
+
+          <div class="card bg-transparent border-0 text-center">
+
+            <div class="mx-auto rounded-circle bg-light d-flex align-items-center justify-content-center shadow-lg"
+              style="width:300px;height:300px;" onmouseover="this.classList.remove('bg-dark');this.classList.add('bg-white');"
+              onmouseout="this.classList.remove('bg-white');this.classList.add('bg-dark');">
+
+              <img src="https://themewagon.github.io/Profusion/images/img-1.png"
+                class="img-fluid rounded-circle p-5" alt="">
+
+            </div>
+
+            <div class="mt-4">
+              <h4 class="fw-bold">ROCK</h4>
+              <h4 class="fw-bold">DANCE</h4>
+              <a href="#" class="btn btn-dark rounded-pill px-4 mt-3">READ MORE</a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Card -->
+        <div class="col-lg-4 col-md-6">
+
+          <div class="card bg-transparent border-0 text-center">
+
+            <div class="mx-auto rounded-circle bg-dark d-flex align-items-center justify-content-center shadow"
+              style="width:220px;height:220px; transition:0.3s;"
+              onmouseover="this.classList.remove('bg-dark');this.classList.add('bg-white');"
+              onmouseout="this.classList.remove('bg-white');this.classList.add('bg-dark');">
+
+              <img src="https://themewagon.github.io/Profusion/images/img-2.png"
+                class="img-fluid rounded-circle p-4" alt="">
+
+            </div>
+
+            <div class="mt-4">
+              <h4 class="fw-bold">HIP HOP</h4>
+              <h4 class="fw-bold">DANCE</h4>
+              <a href="#" class="btn btn-dark rounded-pill px-4 mt-3">READ MORE</a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+<br><br><br>
+
+  <!-- SECTION 1 -->
+  <section class="py-5 text-center" id="about">
+    <div class="container">
+
+      <!-- Heading -->
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h1 class="fw-bold display-5 text-dark">ABOUT OUR DANCE STUDIO</h1>
+          <p class="text-muted mt-3">
+            English. Many desktop publishing packages and web page editors now use Lorem Ipsum
+            as their default model text, and a search
+          </p>
+        </div>
+      </div>
+
+      <!-- Images Section -->
+      <div class="row justify-content-center align-items-center">
+        <div class="col-md-5">
+          <img src="https://themewagon.github.io/Profusion/images/about-img.png" class="img-fluid rounded"
+            alt="Dance Couple 1">
+        </div>
+
+        <!-- <div class="col-md-5">
+                <img src="https://via.placeholder.com/400x400" 
+                     class="img-fluid rounded" 
+                     alt="Dance Couple 2">
+            </div>
+        </div> -->
+
+        <!-- Bottom Text -->
+        <div class="row justify-content-center mt-5">
+          <div class="col-lg-9">
+            <p class="text-muted">
+              using 'Content here, content here', making it look like readable English.
+              Many desktop publishing packages and web page editors now use Lorem Ipsum as
+              their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their
+              infancy.
+            </p>
+
+            <!-- Button -->
+            <div class="mt-4">
+              <a href="#" class="btn btn-dark px-5 py-3 rounded-pill">
+                READ MORE
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+  </section>
+
+  <!-- PRICE SECTION -->
+  <section class="py-5 text-center">
+
+    <div class="container">
+
+      <!-- Title -->
+      <div class="row mb-5">
+        <div class="col-12">
+          <h1 class="fw-bold display-5 text-dark">OUR PRICE</h1>
+        </div>
+      </div>
+
+      <!-- Pricing Cards Row -->
+      <div class="row justify-content-center g-5">
+
+        <!-- FIRST PRICE -->
+        <div class="col-md-6 col-lg-5">
+          <div class="position-relative">
+
+            <!-- Top Gradient Header -->
+            <div class="text-white fw-bold py-4" style="background: linear-gradient(90deg,#f06d6d,#f2a51a);">
+              <h4 class="mb-0">FIRST PRICE</h4>
+            </div>
+
+            <!-- Card Body -->
+            <div class="card border-0 shadow-lg mx-4" style="margin-top:-30px;">
+              <div class="card-body py-5">
+
+                <h2 class="fw-bold">
+                  <span class="text-danger">$</span>500
+                  <small class="fs-5 fw-normal">/one month</small>
+                </h2>
+
+                <div class="my-3">
+                  <div class="bg-danger mx-auto rounded" style="width:60px;height:4px;"></div>
+                </div>
+
+                <p class="text-muted mt-4">
+                  Passages of<br>
+                  Lorem Ipsum<br>
+                  available, but<br>
+                  the majority<br>
+                  have suffered<br>
+                  alteration
+                </p>
+
+                <div class="mt-4">
+                  <a href="#" class="btn btn-dark rounded-pill px-5 py-2">
+                    JOIN NOW
+                  </a>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- SECOND PRICE -->
+        <div class="col-md-6 col-lg-5" id="service">
+          <div class="position-relative">
+
+            <!-- Top Gradient Header -->
+            <div class="text-white fw-bold py-4" style="background: linear-gradient(90deg,#f06d6d,#f2a51a);">
+              <h4 class="mb-0">SECOUND PRICE</h4>
+            </div>
+
+            <!-- Card Body -->
+            <div class="card border-0 shadow-lg mx-4" style="margin-top:-30px;">
+              <div class="card-body py-5">
+
+                <h2 class="fw-bold">
+                  <span class="text-danger">$</span>1000
+                  <small class="fs-5 fw-normal">/one month</small>
+                </h2>
+
+                <div class="my-3">
+                  <div class="bg-danger mx-auto rounded" style="width:60px;height:4px;"></div>
+                </div>
+
+                <p class="text-muted mt-4">
+                  Passages of<br>
+                  Lorem Ipsum<br>
+                  available, but<br>
+                  the majority<br>
+                  have suffered<br>
+                  alteration
+                </p>
+
+                <div class="mt-4">
+                  <a href="#" class="btn btn-dark rounded-pill px-5 py-2">
+                    JOIN NOW
+                  </a>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+<br><br><br><br><br><br><br>
+    <section class="py-5 text-white" style="background: linear-gradient(90deg,#f06d6d,#f2a51a);" id="client">
+
+      <div class="container">
+
+        <div class="text-center mb-5">
+          <h1 class="fw-bold display-5">TESTIMONIAL</h1>
+        </div>
+
+        <div id="testimonialSlider" class="carousel slide" data-bs-ride="carousel">
+
+          <div class="carousel-indicators position-static mt-4">
+            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="0"
+              class="active bg-dark"></button>
+            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="1" class="bg-light"></button>
+            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="2" class="bg-light"></button>
+            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="3" class="bg-light"></button>
+          </div>
+
+          <div class="carousel-inner">
+
+            <!-- ================= SLIDE 1 ================= -->
+            <div class="carousel-item active">
+              <div class="row justify-content-center g-4">
+
+                <!-- TOP BOX -->
+                <div class="col-lg-8">
+                  <div class="card border-0 shadow-lg rounded-4 p-4 text-center">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg"
+                      class="rounded-circle border border-4 border-dark mx-auto mb-3" width="100">
+                    <h5 class="fw-bold text-dark">Jonyro</h5>
+                    <p class="text-warning mb-2">Voluptate</p>
+                    <p class="text-muted small">
+                      consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- BOTTOM LEFT -->
+                <div class="col-md-6">
+                  <div class="card border-0 shadow rounded-4 p-4 text-center">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg"
+                      class="rounded-circle border border-3 border-dark mx-auto mb-3" width="80">
+                    <h6 class="fw-bold text-dark">Jonyro</h6>
+                    <p class="text-muted small">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                </div>
+
+                <!-- BOTTOM RIGHT -->
+                <div class="col-md-6">
+                  <div class="card border-0 shadow rounded-4 p-4 text-center">
+                    <img src="https://randomuser.me/api/portraits/men/12.jpg"
+                      class="rounded-circle border border-3 border-dark mx-auto mb-3" width="80">
+                    <h6 class="fw-bold text-dark">Jonyro</h6>
+                    <p class="text-muted small">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- ================= SLIDE 2 ================= -->
+            <div class="carousel-item">
+              <div class="row justify-content-center g-4">
+
+                <div class="col-lg-8">
+                  <div class="card border-0 shadow-lg rounded-4 p-4 text-center">
+                    <img src="https://randomuser.me/api/portraits/men/60.jpg"
+                      class="rounded-circle border border-4 border-dark mx-auto mb-3" width="100">
+                    <h5 class="fw-bold text-dark">Jonyro</h5>
+                    <p class="text-warning mb-2">Voluptate</p>
+                    <p class="text-muted small">
+                      consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="card border-0 shadow rounded-4 p-4 text-center">
+                    <img src="https://randomuser.me/api/portraits/men/22.jpg"
+                      class="rounded-circle border border-3 border-dark mx-auto mb-3" width="80">
+                    <h6 class="fw-bold text-dark">Jonyro</h6>
+                    <p class="text-muted small">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="card border-0 shadow rounded-4 p-4 text-center">
+                    <img src="https://randomuser.me/api/portraits/men/75.jpg"
+                      class="rounded-circle border border-3 border-dark mx-auto mb-3" width="80">
+                    <h6 class="fw-bold text-dark">Jonyro</h6>
+                    <p class="text-muted small">Lorem ipsum dolor sit amet.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- You can duplicate same pattern for Slide 3 & 4 -->
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+<!-- CONTACT SECTION -->
+<section class="py-5" id="contect">
+  <div class="container">
+    
+    <!-- Title -->
+    <div class="row">
+      <div class="col-12 text-center mb-5">
+        <h1 class="fw-bold">GET IN TOUCH</h1>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="row justify-content-center">
+      <div class="col-lg-6 col-md-8">
+        
+        <form>
+          
+          <div class="mb-4">
+            <input type="text" class="form-control rounded-pill py-3" placeholder="Name">
+          </div>
+
+          <div class="mb-4">
+            <input type="text" class="form-control rounded-pill py-3" placeholder="Phone Number">
+          </div>
+
+          <div class="mb-4">
+            <input type="email" class="form-control rounded-pill py-3" placeholder="Email">
+          </div>
+
+          <div class="mb-4">
+            <textarea class="form-control rounded-4 py-3" rows="5" placeholder="Massage"></textarea>
+          </div>
+
+          <div class="d-grid">
+            <button type="submit" class="btn btn-lg rounded-pill text-white py-3" style="background-color:#f47c57;">
+              SEND NOW
+            </button>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER SECTION -->
+<section class="bg-dark text-white py-4">
+  <div class="container">
+    <div class="row text-center text-md-start align-items-center">
+      
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h6 class="mb-0">📍 Location</h6>
+      </div>
+
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h6 class="mb-0">📞 Call +01 1234567890</h6>
+      </div>
+
+      <div class="col-md-4">
+        <h6 class="mb-0">✉ demo@gmail.com</h6>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="container-fluid p-0 position-relative">
+
+  <!-- Map Image
+  <img src="https://maps.googleapis.com/maps/api/staticmap?center=Eiffel+Tower,Paris&zoom=16&size=1600x600&maptype=roadmap&markers=color:red%7CEiffel+Tower"
+       class="img-fluid w-100"
+       alt="Map"> -->
+
+ 
+
+  <!-- MAP SECTION -->
+  <section class="w-100">
+    <div class="container-fluid p-0">
+      <iframe 
+        src="https://www.google.com/maps?q=Eiffel+Tower&output=embed"
+        class="w-100"
+        height="500"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER SECTION -->
+  <section class="py-4 text-white text-center"
+           style="background: linear-gradient(to right, #f06d6d, #f6b000);">
+    <div class="container">
+      <p class="mb-0">
+        © 2020 All Rights Reserved. Design by Free html Templates Distribution by Themewagon
+      </p>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+

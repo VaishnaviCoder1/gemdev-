@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap ola</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome-free-7.1.0-web/css/all.min.css">
+    <style>
+        * {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .btn {
+            border-radius: 0px !important;
+            margin-right: 23px !important;
+            font-weight: 500;
+        }
+
+        .card-container {
+            width: 100%;
+            height: 705px;
+            padding-top: 79px;
+        }
+
+        .card-container-2 .card {
+            border: none !important;
+            margin: 30px !important;
+        }
+
+        .card-container .card {
+            border: none !important;
+            margin: 30px !important;
+        }
+
+        .card-container .container img {
+            width: 140px;
+            height: 140px;
+        }
+
+        .card-title {
+            font-size: 40px;
+        }
+
+        .card-text {
+            font-size: 28px;
+        }
+
+        .card-para {
+            font-size: 16px;
+            color: gray;
+            font-weight: 400;
+        }
+
+        /*  */
+        .card-2 {
+            padding: 152px 0px;
+        }
+
+        .card-container-2 img {
+            width: 260px;
+            height: 192px;
+            border-radius: 0%;
+
+        }
+
+        .card-container-2 .card {
+            margin: 12px !important;
+        }
+
+        .card-body {
+            padding: 0% !important;
+        }
+
+        .card-container-2 .card-title {
+            font-size: 24px;
+            line-height: 48px;
+
+        }
+
+        .card-container-2 .card-text {
+            font-size: 19px;
+            /* width: 260px; */
+            color: gray;
+            line-height: 24px;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+        }
+
+        strong {
+            font-size: 19px;
+            color: black;
+            font-weight: 400;
+        }
+
+        h1 {
+            font-size: 40px;
+            text-shadow: 1.152px 1.152px 0 #fff, 1.728px 1.728px 0 #92c83e;
+        }
+
+        .card-2 h1 {
+            transform: translateX(220px) translateY(-20px);
+            padding-left: 130px;
+        }
+
+        /*  */
+        .video-container {
+            gap: 58px;
+            padding-top: 130px;
+        }
+
+        video {
+            width: 483px;
+            height: 613px;
+        }
+
+        /* .fs-18{
+        font-size: 18px;
+       } */
+
+        .fc-gray {
+            color: #4A4A4A;
+        }
+
+        .image-mob {
+            width: 350px;
+            height: 136px;
+        }
+
+        .hero-section img {
+            width: 110%;
+            height: 50vh;
+            object-fit: cover;
+            transform: rotate(-2deg) translate(-100px, -25px);
+        }
+
+        .card-7 {
+            justify-content: center;
+            /* display: flex;
+            */
+            padding-left: 400px;
+        }
+
+        .section-space {
+            padding: 70px 0;
+        }
+
+        /* extra side breathing like ola */
+        .side-space {
+            padding-left: 253px;
+            padding-right: 267px;
+        }
+
+        .title {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            text-shadow: 1.152px 1.152px 0 #fff, 1.728px 1.728px 0 #92c83e;
+        }
+
+        .desc {
+            color: #555;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .stat h3 {
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .stat p {
+            color: #555;
+            margin: 0;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+
+        }
+
+        .img-small {
+            height: 260px;
+        }
+
+        .img-large {
+            height: 540px;
+        }
+
+        .more-link {
+            color: #16a34a;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .side-space {
+            padding-left: 200px;
+            padding-right: 200px;
+        }
+
+        .hero-img {
+            width: 100%;
+            border-radius: 16px;
+        }
+
+        .main-title {
+            font-size: 44px;
+            font-weight: 700;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            text-shadow: 1.152px 1.152px 0 #fff, 1.728px 1.728px 0 #92c83e;
+        }
+
+        .sub {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .bold-line {
+            font-weight: 700;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .cta {
+            color: #16a34a;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .powered {
+            color: #777;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        /* blog */
+        .blog {
+            padding: 10% 0px;
+            transform: rotate(-3deg) scale(1.1);
+        }
+
+        .blog .container {
+            transform: rotate(3deg) scale(1);
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .bg-lightgreen {
+            background: #F1F6E9 !important;
+        }
+
+        /* footer */
+        .footer-bg {
+            background: #f2f2f2;
+            padding: 60px 0 20px;
+
+        }
+
+        .footer-logo {
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        .footer-links a {
+            display: block;
+            color: #000;
+            text-decoration: none;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .social-icons i {
+            font-size: 20px;
+            margin-right: 20px;
+            cursor: pointer;
+        }
+
+        .bottom-bar {
+            border-top: 1px solid #ddd;
+            margin-top: 40px;
+            padding-top: 15px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        .bottom-links a {
+            color: #777;
+            margin-right: 20px;
+            text-decoration: underline;
+        }
+        .mb-5 {
+        margin-bottom: 4rem !important;
+        margin-left: 240px;
+        }
+
+
+
+
+        @media (max-width: 576px) {
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .card-title {
+                font-size: 24px;
+            }
+
+            .card-text {
+                font-size: 18px;
+            }
+
+            .card-container img {
+                width: 90%;
+                height: auto;
+            }
+
+            .card-container .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                margin: 15px 0 !important;
+            }
+
+            .card-container-2 {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .video-container {
+                gap: 20px;
+            }
+
+            video {
+                width: 95%;
+            }
+
+            .hero-section img {
+                width: 140%;
+                height: 35vh;
+                transform: rotate(-2deg) translate(-60px, -10px);
+            }
+        }
+
+        .col-lg-3 {
+            flex: 0 0 auto;
+            width: 15%;
+        }
+
+        .col-lg-4 {
+            flex: 0 0 auto;
+            width: 19.333333%;
+            padding-left: 260px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- nav start -->
+    <nav class="navbar navbar-dark bg-black fixed-top">
+        <div class="container-fluid">
+
+            <!-- img -->
+            <a class="navbar-brand" href="#"><img src="imge/ola-white-logo.svg" alt=""></a>
+
+            <!-- link start -->
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex flex-row p-2 d-none d-lg-flex ">
+                <li class="nav-item">
+                    <a class="nav-link active text-white p-2" aria-current="page" href="#">ola electric</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white p-2" href="#">krutrim</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white p-2" aria-disabled="true">outstation</a>
+                </li>
+            </ul>
+            <!-- link end -->
+
+            <!-- btn start -->
+            <div class="d-none d-lg-flex gap-2">
+                <button type="button" class="btn btn-dark py-3 ">Book an ola cab</button>
+                <button type="button" class="btn btn-light py-3">Free S1 test drive</button>
+            </div>
+            <!-- btn end -->
+
+            <!-- off-canvas -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end text-bg-white" tabindex="-1" id="offcanvasDarkNavbar"
+                aria-labelledby="offcanvasDarkNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel"></h5>
+                    <button type="button" class="btn-close btn-close-black" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body bg-white">
+                    <div class="overflow-auto h-50">
+                        <ul class="navbar-nav d-flex justify-content-center text-center">
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link fc-gray" aria-current="page" href="#">Book an ola Cab</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link fc-gray" href="#">Drive with Ola</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link  fc-gray" href="#">Ola S1</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link  fc-gray" href="#">Ola Electric</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link  fc-gray" href="#">Krutrim</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link  fc-gray" href="#">Outstation</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link  fc-gray" href="#">Ola FutureFactory</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link  fc-gray" href="#">Ola Corporate</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link  fc-gray" href="#">Ola Foundation</a>
+                            </li>
+                            <li class="nav-item fs-5 py-2 px-0">
+                                <a class="nav-link fc-gray" href="#">Support</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- img start -->
+                    <div class="image-mob py-5 px-2">
+                        <img src="imge/pink-banner-mob.png" alt="" width="350px" height="136px">
+                    </div>
+                    <!-- img end -->
+
+
+
+                    <!-- <form class="d-flex mt-3" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-success" type="submit">Search</button>
+                    </form> -->
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav end -->
+    <!---hero-section-->
+    <div class="hero-section">
+        <img src="imge/hero-banner.webp" alt="">
+    </div>
+    <!-----button start------>
+    <div class="card text-center rounded-0">
+        <div class="card-header rounded-0">
+            <ul class="nav nav-tabs card-header-tabs">
+                <li class="nav-item">
+                    <button class="nav-link active fc-gray fs-14 fw-bold" data-bs-toggle="tab" data-bs-target="#1">
+                        Daily
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link fc-gray fs-14 fw-bold" data-bs-toggle="tab" data-bs-target="#2">
+                        Rental
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link fc-gray fs-14 fw-bold" data-bs-toggle="tab" data-bs-target="#3">
+                        Outstation
+                    </button>
+                </li>
+            </ul>
+        </div>
+        <div class="tab-content">
+            <div class="tab-pane fade show active card-body" id="1">
+                <button type="button" class="btn btn-white p-3 rounded-0 fw-semibold fs-16 border border-dark me-5">
+                    Current location
+                </button>
+                <span class="li"></span>
+                <button type="button" class="btn btn-white p-3 rounded-0 fw-semibold fs-16 border border-dark me-5">
+                    Enter Location
+                </button>
+
+                <button type="button" class="style-btn btn btn-dark p-3 rounded-0 fw-bold fs-17 text-uppercase">
+                    Search
+                    <span class="fc-green fs-17 fw-bold text-uppercase">ola cabs</span><i
+                        class="fa-solid fa-arrow-right-long fc-green"></i>
+                </button>
+            </div>
+
+            <div class="tab-pane fade card-body" id="2">
+                <button type="button" class="btn btn-white p-3 rounded-0 fw-semibold fs-16 border border-dark me-5">
+                    Current location
+                </button>
+                <span class="li"></span>
+                <button type="button" class="btn btn-white p-3 rounded-0 fw-semibold fs-16 border border-dark me-5">
+                    Select Package
+                </button>
+
+                <button type="button" class="style-btn btn btn-dark p-3 rounded-0 fw-bold fs-17 text-uppercase">
+                    Search
+                    <span class="fc-green fs-17 fw-bold text-uppercase">Rental cabs</span><i
+                        class="fa-solid fa-arrow-right-long fc-green"></i>
+                </button>
+            </div>
+
+            <div class="tab-pane fade card-body" id="3">
+                <button type="button" class="btn btn-white p-3 rounded-0 fw-semibold fs-16 border border-dark me-5">
+                    Current location
+                </button>
+                <span class="li"></span>
+                <button type="button" class="btn btn-white p-3 rounded-0 fw-semibold fs-16 border border-dark me-5">
+                    Enter Location
+                </button>
+
+                <button type="button" class="style-btn btn btn-dark p-3 rounded-0 fw-bold fs-17 text-uppercase">
+                    Search
+                    <span class="fc-green fs-17 fw-bold text-uppercase">Outstation cabs</span><i
+                        class="fa-solid fa-arrow-right-long fc-green"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- button end -->
+    <!-- card 1 start -->
+    <div class="card-container text-center">
+        <img src="imge/index_banner.png" alt="" width="831px" height="134px">
+        <h1 class="m-5 py-5">Global mobility ecosystem driving <br> communities forward</h1>
+        <div class="container d-flex justify-content-center">
+            <div class="card" style="width: 18rem;">
+                <img src="imge/cts-covered.svg" class="card-img-top d-block mx-auto" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title ">250+</h5>
+                    <p class="card-text">Cities covered</p>
+                    <p class="card-para">Across India, Australia, <br> New Zealand and the UK</p>
+                </div>
+            </div>
+            <!-- 2 -->
+            <div class="card" style="width: 18rem;">
+                <img src="imge/year-rides.svg" class="card-img-top d-block mx-auto" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">55 Cr+</h5>
+                    <p class="card-text ">Yearly rides</p>
+                    <p class="card-para ">Booked by our <br> customers every year</p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="card" style="width: 18rem;">
+                <img src="imge/kms-covered.svg" class="card-img-top d-block mx-auto" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">12 Cr+</h5>
+                    <p class="card-text">Kilometers on S1</p>
+                    <p class="card-para ">Distance covered on Ola <br> S1 scooters within a year <br> of launch</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- card end -->
+
+
+    <!--  card 2 start-->
+    <div class="card-2">
+        <h1>There's an Ola ride for everyone</h1>
+        <div class="card-container-2 d-flex justify-content-center">
+            <div class="card" style="width: 260px; height: 192px;">
+                <img src="imge/ride-budget.svg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">For any budget</h5>
+                    <p class="card-text">From <strong>Bikes</strong> and <strong>Autos</strong> to <strong>Prime
+                            Sedans</strong> and <strong>Prime SUVs</strong>, you will find a ride in your
+                        budget at your convenience any time.</p>
+                </div>
+            </div>
+            <!-- 2 -->
+            <div class="card" style="width: 260px; height: 192px;">
+                <img src="imge/ride-distance.svg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">For any distance</h5>
+                    <p class="card-text">Book rides within the city with <strong>Daily</strong>, or take a trip to your
+                        favourite
+                        destinations outside the city with <strong>Outstation.</strong></p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="card" style="width: 260px; height: 192px;">
+                <img src="imge/ride-duration.svg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">For any duration</h5>
+                    <p class="card-text">Easily plan a day out without having to worry about conveyance with an
+                        hour-based
+                        package from <strong>Rental</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- card2 end -->
+
+    <!-- vid start -->
+
+    <div class="video-container d-flex justify-content-center">
+        <div class="column text-center">
+            <video autoplay loop poster="thumb.jpg" controls>
+                <source src="https://assets.olacabs.com/ola-prod-website/for-riders.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="column">
+            <h1>Making innovations <br> since 2011</h1>
+        </div>
+    </div>
+    <br><br><br><br>
+    <!------about start---->
+    <div class="container-fluid section-space">
+        <div class="side-space">
+
+            <!-- Heading -->
+            <h2 class="title">Making a difference</h2>
+
+            <!-- Text + numbers -->
+            <div class="row mb-4">
+                <div class="col-lg-6 mb-3">
+                    <p class="desc">
+                        Ola Foundation, the social welfare arm of Ola, is an outcome of a belief based
+                        on real interactions, research, and extensive study <br>on the far-reaching impact
+                        of enabling and equipping people.
+                    </p>
+                </div>
+
+                <div class="col-lg-3 col-6 stat mb-3">
+                    <h3>1 Lakh+</h3>
+                    <p>Families impacted in <br>FY 2020-21</p>
+                </div>
+
+                <div class="col-lg-3 col-6 stat mb-3">
+                    <h3>93 Lakh+</h3>
+                    <p>Meals enabled across<br> India inFY 2020-21</p>
+                </div>
+            </div>
+
+            <!-- Images -->
+            <div class="row g-3">
+                <div class="col-lg-6">
+                    <div class="row g-3">
+                        <div class="col-12 img-box img-small">
+                            <img src="imge/womens.png" alt="">
+                        </div>
+                        <div class="col-12 img-box img-small">
+                            <img src="imge/donating.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 img-box img-large">
+                    <img src="imge/mother-son.png" alt="">
+                </div>
+            </div>
+
+            <!-- link -->
+            <div class="mt-4">
+                <a href="#" class="more-link">More about Ola Foundation →</a>
+            </div>
+
+        </div>
+    </div>
+    <!-----about-end----->
+    <!----food-page------->
+    <div class="container-fluid section-space">
+        <div class="side-space">
+
+            <div class="row align-items-center g-5">
+
+                <!-- LEFT IMAGE -->
+                <div class="col-lg-6">
+                    <img src="imge/ola_grocery_web-20250116-050429.webp" class="hero-img" alt="">
+                    <p class="powered">Powered by Ola Stores Technologies Private Limited</p>
+                </div>
+
+                <!-- RIGHT CONTENT -->
+                <div class="col-lg-6">
+                    <h2 class="main-title">
+                        One Platform, Endless Options.Your our one-stop solution for
+                        Food, Grocery, Fashion, Gift Cards & Electronics.
+                    </h2>
+
+                    <p class="sub">In collaboration with ONDC</p>
+
+                    <p class="bold-line">
+                        Unlock exclusive benefits of up to 50% off across leading brands.
+                    </p>
+
+                    <a href="#" class="cta">Explore more on the OLA App →</a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- blog start -->
+    <div class="blog bg-lightgreen">
+        <div class="container px-10">
+            <h1 class="fs-40 t-shadow mb-5">
+                Recent from our blogs
+            </h1>
+            <div class="row">
+                <!-- card1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card  border-0" style="width: 17rem;">
+                        <img src="imge/pli-agreement.png" class="card-img-top rounded-0" alt="...">
+                        <div class="card-body bg-lightgreen">
+                            <p class="fs-18 fw-bold">Ola signs PLI agreement</p>
+                            <h1 class="fs-14 fw-bold fc-green">Know more <i
+                                    class="fa-solid fa-arrow-right-long fc-green"></i></h1>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card  border-0" style="width: 17rem;">
+                        <img src="imge/ola-to-invest.png" class="card-img-top rounded-0" alt="...">
+                        <div class="card-body  bg-lightgreen">
+                            <p class="fs-18 fw-bold">Ola to invest $500 million</p>
+                            <h1 class="fs-14 fw-bold fc-green">Know more <i
+                                    class="fa-solid fa-arrow-right-long fc-green"></i></h1>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card  border-0" style="width: 17rem;">
+                        <img src="imge/indigenous-cell.png" class="card-img-top rounded-0" alt="...">
+                        <!-- <img src="imge/indigenous-cell.png" class="card-img-top rounded-0" alt="..."> -->
+                        <div class="card-body  bg-lightgreen">
+                            <p class="fs-18 fw-bold">India's first indigenous cell</p>
+                            <h1 class="fs-14 fw-bold fc-green">Know more <i
+                                    class="fa-solid fa-arrow-right-long fc-green"></i></h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- blog end -->
+    <br><br><br><br>
+    <!----end----->
+    <footer class="footer-bg">
+        <div class="container">
+            <div class="row">
+
+                <!-- Logo + Social -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-logo">OLA</div>
+                    <div class="social-icons mt-4">
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                    </div>
+                </div>
+
+                <!-- Column 1 -->
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <a href="#">Book a cab</a>
+                    <a href="#">Drive with us</a>
+                    <a href="#">Outstation</a>
+                    <a href="#">Rental</a>
+                    <a href="#">Ola Money</a>
+                    <a href="#">Corporate</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <a href="#">About Us</a>
+                    <a href="#">Contact Us</a>
+                    <a href="#">Support</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Media Centre</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-lg-3 col-md-6 footer-links">
+                    <a href="#">Ola S1</a>
+                    <a href="#">Futurefactory</a>
+                    <a href="#">Electric</a>
+                    <a href="#">Investor Relations</a>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="d-flex justify-content-between align-items-center flex-wrap bottom-bar">
+                <div>
+                    Copyright © 2024 Ola Electric Mobility Pvt Ltd. All Rights Reserved.
+                </div>
+
+                <div class="bottom-links">
+                    <a href="#">Notices</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+
+                <div>
+                    India <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

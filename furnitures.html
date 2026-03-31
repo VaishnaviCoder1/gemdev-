@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Vintagefur</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .box {
+            width: 570px;
+            height: 340px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .overlay {
+            background: rgba(255, 193, 7, 0.9);
+            opacity: 0;
+            transition: 0.4s;
+        }
+
+        .box:hover .overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#">VINTAGEFUR</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-4">
+                    <li class="nav-item"><a class="nav-link active" href="#home">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#service">SERVICES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#shop">SHOP</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <div class="d-none d-lg-block">
+                <a href="#" class="text-dark text-decoration-none">LOGIN</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ================= SLIDER ================= -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" id="home">
+
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <div class="vh-100 d-flex align-items-center justify-content-center text-center text-dark"
+                    style="background: url('https://themewagon.github.io/vintagefur/images/banner-bg.png') center/cover no-repeat;">
+
+                    <div class="container">
+                        <h1 class="display-1 fw-bold">FURNITURE</h1>
+                        <p class="lead mt-3 mb-4">
+                            There are many variations of passages of Lorem Ipsum available,
+                            but the majority have suffered alteration in some form.
+                        </p>
+                        <a href="#contact" class="btn btn-warning btn-lg px-5">CONTACT US</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <div class="vh-100 d-flex align-items-center justify-content-center text-center text-dark"
+                    style="background: url('https://themewagon.github.io/vintagefur/images/banner-bg.png') center/cover no-repeat;">
+
+                    <div class="container">
+                        <h1 class="display-1 fw-bold">MODERN DESIGN</h1>
+                        <p class="lead mt-3 mb-4">
+                            Beautiful and elegant interior solutions for your home and office.
+                        </p>
+                        <a href="#" class="btn btn-warning btn-lg px-5">CONTACT US</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Left Arrow -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-4"></span>
+        </button>
+
+        <!-- Right Arrow -->
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-4"></span>
+        </button>
+
+    </div>
+    <br><br><br>
+    <!-- ================= OUR SERVICES SECTION ================= -->
+
+    <section class="py-5" id="service">
+        <div class="container py-5">
+
+            <!-- Title -->
+            <div class="text-center mb-5">
+                <h1 class="fw-bold display-6">OUR SERVICES</h1>
+                <p class="text-muted mt-3">
+                    There are many variations of passages of Lorem Ipsum
+                </p>
+                <br><br><br><br>
+            </div>
+
+            <!-- Services Row -->
+            <div class="row text-center g-5">
+
+                <!-- Service 1 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="mb-4">
+                        <img src="https://themewagon.github.io/vintagefur/images/icon-1.png" class="img-fluid"
+                            width="80">
+                    </div>
+                    <h4 class="fw-semibold">FURNITURES</h4>
+                    <p class="text-muted mt-3">
+                        There are many variations of passages of Lorem Ipsum available, but the
+                    </p>
+                    <a href="#" class="btn btn-warning px-4 py-2 mt-3 fw-semibold text-white">
+                        READ MORE
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="mb-4">
+                        <img src="https://themewagon.github.io/vintagefur/images/icon-2.png" class="img-fluid"
+                            width="80">
+                    </div>
+                    <h4 class="fw-semibold">OFFICE</h4>
+                    <p class="text-muted mt-3">
+                        There are many variations of passages of Lorem Ipsum available, but the
+                    </p>
+                    <a href="#" class="btn btn-warning px-4 py-2 mt-3 fw-semibold text-white">
+                        READ MORE
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="mb-4">
+                        <img src="https://themewagon.github.io/vintagefur/images/icon-3.png" class="img-fluid"
+                            width="80">
+                    </div>
+                    <h4 class="fw-semibold">HOME</h4>
+                    <p class="text-muted mt-3">
+                        There are many variations of passages of Lorem Ipsum available, but the
+                    </p>
+                    <a href="#" class="btn btn-warning px-4 py-2 mt-3 fw-semibold text-white">
+                        READ MORE
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="mb-4">
+                        <img src="https://themewagon.github.io/vintagefur/images/icon-4.png" class="img-fluid"
+                            width="80">
+                    </div>
+                    <h4 class="fw-semibold">BADROOM</h4>
+                    <p class="text-muted mt-3">
+                        There are many variations of passages of Lorem Ipsum available, but the
+                    </p>
+                    <a href="#" class="btn btn-warning px-4 py-2 mt-3 fw-semibold text-white">
+                        READ MORE
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <br><br><br><br>
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="py-5" style="background-color:#f5b400;" id="about">
+        <div class="container py-5">
+
+            <div class="row align-items-center">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6 text-white">
+                    <h1 class="display-5 fw-bold mb-4">ABOUT US</h1>
+
+                    <p class="mb-5 fs-5">
+                        There are many variations of passages of Lorem Ipsum available,
+                        but the majority have suffered alteration in some form, by injected
+                        humour, or randomised words which don't look even slightly believable.
+                        There are many variations of passages of Lorem Ipsum available, but the majority have able
+                    </p>
+
+                    <a href="#" class="btn btn-dark btn-lg px-5 py-3">
+                        READ MORE
+                    </a>
+                </div>
+
+                <!-- RIGHT IMAGE -->
+                <div class="col-lg-6 text-center mt-5 mt-lg-0">
+                    <img src="https://themewagon.github.io/vintagefur/images/img-1.png" class="img-fluid"
+                        alt="Furniture">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <br><br><br><br><br><br><br><br><br>
+
+    <!-- ================= SHOP-SECTION ================= -->
+
+    <div class="container py-5" style="padding-right: 80px; padding-left: 80px;" id="shop">
+
+        <!-- Heading -->
+        <div class="text-center mb-5">
+            <h1 class="fw-bold">OUR FURNITURES</h1>
+            <p class="text-muted">There are many variations of passages of Lorem Ipsum</p>
+        </div>
+        <br><br><br><br>
+        <!-- Row -->
+        <div class="row justify-content-between gx-5 gy-5">
+
+            <!-- Left -->
+            <div class="col-lg-6 d-flex justify-content-center">
+                <div>
+
+                    <!-- Image -->
+                    <img src="	https://themewagon.github.io/vintagefur/images/img-2.png" class="img-fluid rounded"
+                        style="width:570px; height:340px; object-fit:cover;">
+
+                    <!-- Text -->
+                    <div class="mt-4">
+                        <h6 class="fw-bold text-warning text-uppercase">
+                            Tempor incididunt ut labore et dolore
+                        </h6>
+                        <p class="text-muted mt-3">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                            veniam, quis nostrud exercitation ullamco laboris nisi
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right -->
+            <div class="col-lg-6 d-flex justify-content-center">
+                <div class="position-relative">
+
+                    <!-- Image -->
+                    <img src="https://themewagon.github.io/vintagefur/images/img-3.png" class="img-fluid rounded"
+                        style="width:570px; height:340px; object-fit:cover;">
+
+                    <!-- Text -->
+                    <div class="mt-4">
+                        <h6 class="fw-bold text-warning text-uppercase">
+                            Tempor incididunt ut labore et dolore
+                        </h6>
+                        <p class="text-muted mt-3">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                            veniam, quis nostrud exercitation ullamco laboris nisi
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <br><br>
+
+    <!-- ================= DESIGN PART================= -->
+
+    <!-- Section -->
+    <div class="position-relative text-center text-white d-flex align-items-center justify-content-center"
+        style="background:url('https://images.unsplash.com/photo-1556911220-bff31c812dba') center/cover no-repeat; min-height:500px;">
+
+        <!-- Yellow Overlay -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-warning opacity-75"></div>
+
+        <!-- Content -->
+        <div class="position-relative container py-5">
+
+            <h1 class="fw-bold display-5">WHO WE ARE ?</h1>
+            <h5 class="mt-3">DESIGNERS & INNOVATORS</h5>
+
+            <p class="mt-4 mx-auto" style="max-width:900px;">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi utLorem ipsum dolor sit amet,
+                consectetur adipiscing elit,
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+
+            <button class="btn btn-dark px-4 py-2 mt-4 fw-semibold">
+                GET A QUOTE
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= PROJECT ================= -->
+    <section class="py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-5">
+                <h1 class="fw-bold">OUR PROJECTS</h1>
+                <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing</p>
+            </div>
+
+            <div class="row align-items-center">
+
+                <!-- Left Arrow -->
+                <div class="col-1 text-center">
+                    <button class="btn btn-dark rounded-0 px-3 py-3">&#10094;</button>
+                </div>
+
+                <!-- Images -->
+                <div class="col-10">
+                    <div class="row g-4">
+
+                        <!-- CARD -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="position-relative overflow-hidden"
+                                onmouseover="this.children[1].style.opacity='0.8'"
+                                onmouseout="this.children[1].style.opacity='0'">
+
+                                <!-- Image -->
+                                <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9"
+                                    class="img-fluid w-100">
+
+                                <!-- Yellow Overlay -->
+                                <div class="position-absolute top-0 start-0 w-100 h-100 bg-warning d-flex align-items-center justify-content-center"
+                                    style="opacity:0; transition:0.3s;">
+
+                                    <button class="btn  border border-white text-white">
+                                        VIEW MORE
+                                    </button>
+                                </div>
+
+                                <!-- Bottom Text -->
+                                <div class="position-absolute bottom-0 start-0 w-100 text-center text-white p-2">
+                                    MODERN HOME DESIGNE
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- CARD -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="position-relative overflow-hidden"
+                                onmouseover="this.children[1].style.opacity='0.8'"
+                                onmouseout="this.children[1].style.opacity='0'">
+
+                                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+                                    class="img-fluid w-100">
+
+                                <div class="position-absolute top-0 start-0 w-100 h-100 bg-warning d-flex align-items-center justify-content-center"
+                                    style="opacity:0; transition:0.3s;">
+
+                                    <button class="btn  border border-white text-white">
+                                        VIEW MORE
+                                    </button>
+                                </div>
+
+                                <div class="position-absolute bottom-0 start-0 w-100 text-center text-white p-2">
+                                    MODERN HOME DESIGNE
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- CARD -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="position-relative overflow-hidden"
+                                onmouseover="this.children[1].style.opacity='0.8'"
+                                onmouseout="this.children[1].style.opacity='0'">
+
+                                <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858"
+                                    class="img-fluid w-100">
+
+                                <div class="position-absolute top-0 start-0 w-100 h-100 bg-warning d-flex align-items-center justify-content-center"
+                                    style="opacity:0; transition:0.3s;">
+
+                                    <button class="btn  border border-white text-white">
+                                        VIEW MORE
+                                    </button>
+                                </div>
+
+                                <div class="position-absolute bottom-0 start-0 w-100 text-center text-white p-2">
+                                    MODERN HOME DESIGNE
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Arrow -->
+                <div class="col-1 text-center">
+                    <button class="btn btn-dark rounded-0 px-3 py-3">&#10095;</button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= CLIENTS-SECTION ================= -->
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Clients Section</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+
+    <body class="bg-light">
+
+        <section class="py-5">
+
+            <div class="container">
+
+                <!-- Heading -->
+                <div class="text-center mb-5">
+                    <h1 class="fw-bold">WHAT IS SAYS OUR CLIENTS</h1>
+                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing</p>
+                </div>
+
+                <!-- Carousel -->
+                <div id="clientSlider" class="carousel slide" data-bs-ride="carousel">
+
+                    <!-- Indicators -->
+                    <div class="carousel-indicators position-static mt-4">
+                        <button type="button" data-bs-target="#clientSlider" data-bs-slide-to="0"
+                            class="active bg-dark rounded-circle" style="width:12px;height:12px;"></button>
+                        <button type="button" data-bs-target="#clientSlider" data-bs-slide-to="1"
+                            class="bg-warning rounded-circle" style="width:12px;height:12px;"></button>
+                    </div>
+
+                    <!-- Slides -->
+                    <div class="carousel-inner">
+
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center align-items-center g-5">
+
+                                <!-- Left Card -->
+                                <div class="col-lg-6">
+                                    <div class="border p-4 bg-white">
+
+                                        <div class="d-flex align-items-start gap-3">
+                                            <img src="https://randomuser.me/api/portraits/men/32.jpg" width="90">
+
+                                            <div>
+                                                <h5 class="fw-bold">LOKSANS</h5>
+                                                <p class="mb-0 text-muted">
+                                                    ipsum dolor sit amet, consectetur adipiscing elit, sed veniam, quis
+                                                    nostrud exercitation ullamco laboris nisi ut reprehenderit in
+                                                    voluptate velit
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <!-- Right Card -->
+                                <div class="col-lg-6">
+                                    <div class="border p-4 bg-white">
+
+                                        <div class="d-flex align-items-start gap-3">
+                                            <img src="https://randomuser.me/api/portraits/men/75.jpg" width="90">
+
+                                            <div>
+                                                <h5 class="fw-bold">LOKSANS</h5>
+                                                <p class="mb-0 text-muted">
+                                                    ipsum dolor sit amet, consectetur adipiscing elit, sed veniam, quis
+                                                    nostrud exercitation ullamco laboris nisi ut reprehenderit in
+                                                    voluptate velit
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-item">
+                            <div class="row justify-content-center align-items-center g-5">
+
+                                <!-- Left Card -->
+                                <div class="col-lg-6">
+                                    <div class="border p-4 bg-white">
+
+                                        <div class="d-flex align-items-start gap-3">
+                                            <img src="https://randomuser.me/api/portraits/women/44.jpg" width="90">
+
+                                            <div>
+                                                <h5 class="fw-bold">LOKSANS</h5>
+                                                <p class="mb-0 text-muted">
+                                                    ipsum dolor sit amet, consectetur adipiscing elit, sed veniam, quis
+                                                    nostrud exercitation ullamco laboris nisi ut reprehenderit in
+                                                    voluptate velit
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <!-- Right Card -->
+                                <div class="col-lg-6">
+                                    <div class="border p-4 bg-white">
+
+                                        <div class="d-flex align-items-start gap-3">
+                                            <img src="https://randomuser.me/api/portraits/women/68.jpg" width="90">
+
+                                            <div>
+                                                <h5 class="fw-bold">LOKSANS</h5>
+                                                <p class="mb-0 text-muted">
+                                                    ipsum dolor sit amet, consectetur adipiscing elit, sed veniam, quis
+                                                    nostrud exercitation ullamco laboris nisi ut reprehenderit in
+                                                    voluptate velit
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <br><br><br><br><br>
+<!-- ================= CONTACT SECTION ================= -->
+
+        <section class="py-5 text-white" style="background: linear-gradient(rgba(245,180,0,0.9), rgba(245,180,0,0.9)),
+url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f') center/cover no-repeat;" id="contact">
+
+            <div class="container py-5">
+
+                <div class="row align-items-center">
+
+                    <!-- LEFT FORM -->
+                    <div class="col-lg-6">
+
+                        <h1 class="display-6 fw-bold mb-4">CONTACT US</h1>
+
+                        <form>
+
+                            <div class="mb-4">
+                                <input type="text" class="form-control form-control-lg bg-light border-0 py-3"
+                                    placeholder="Name">
+                            </div>
+
+                            <div class="mb-4">
+                                <input type="email" class="form-control form-control-lg bg-light border-0 py-3"
+                                    placeholder="Email">
+                            </div>
+
+                            <div class="mb-4">
+                                <input type="text" class="form-control form-control-lg bg-light border-0 py-3"
+                                    placeholder="Phone Number">
+                            </div>
+
+                            <div class="mb-4">
+                                <textarea class="form-control form-control-lg bg-light border-0 py-3" rows="4"
+                                    placeholder="Massage"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-outline-light px-5 py-3 fw-bold">
+                                SEND
+                            </button>
+
+                        </form>
+
+                    </div>
+
+
+                    <!-- RIGHT MAP -->
+                    <div class="col-lg-6 mt-5 mt-lg-0">
+
+                        <div class="ratio ratio-4x3 shadow">
+                            <iframe src="https://www.google.com/maps?q=Eiffel+Tower&output=embed" allowfullscreen=""
+                                loading="lazy">
+                            </iframe>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ================= FOOTER SECTION ================= -->
+
+        <section class="bg-dark text-light pt-5">
+            <div class="container">
+
+                <div class="row text-start">
+
+                    <!-- Column 1 -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h4 class="fw-bold mb-4">INFORMATION</h4>
+                        <p class="text-secondary lh-lg">
+                            There are many variations of passages of Lorem Ipsum available,
+                            but the majority have suffered alteration in some form, by
+                        </p>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h4 class="fw-bold mb-4">LET US HELP YOU</h4>
+                        <p class="text-secondary lh-lg">
+                            There are many variations of passages of Lorem Ipsum available,
+                            but the majority have suffered alteration in some form, by
+                        </p>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h4 class="fw-bold mb-4">USEFUL LINKS</h4>
+                        <ul class="list-unstyled text-secondary lh-lg">
+                            <li>About Us</li>
+                            <li>Careers</li>
+                            <li>Sell on shopee</li>
+                            <li>Press & News</li>
+                            <li>Competitions</li>
+                            <li>Terms & Conditions</li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h4 class="fw-bold mb-4">OUR DESIGN</h4>
+                        <p class="text-secondary">
+                            There are many variations of passages of Lorem Ipsum available,
+                            but the majority have suffered alteration in some form, by
+                        </p>
+
+                        <div class="mt-4">
+                            <input type="email" class="form-control bg-dark text-light border-0 border-bottom rounded-0"
+                                placeholder="Enter your email">
+                            <div class="text-end mt-3">
+                                <button class="btn btn-light fw-bold px-4">SUBSCRIBE</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="bg-secondary text-dark text-center py-3 mt-4">
+                2023 All Rights Reserved. Design by Free html Templates Distribution By ThemeWagon
+            </div>
+
+        </section>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+
+    </html>
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

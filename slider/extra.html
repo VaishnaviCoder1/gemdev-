@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <style>
+        .item{
+            width: 100%;
+            height: 150px;
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="owl-carousel owl-theme">
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">1</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">2</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">3</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">4</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">5</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">6</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">7</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">8</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">9</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">10</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">11</h4>
+        </div>
+        <div class="item wow animate__flipInX">
+            <h4 class="wow animate__slideOutDown">12</h4>
+        </div>
+    </div>
+</body>
+<script src="js/Untitled-1.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/wow.min.js"></script>
+<script>
+    new WOW().init();
+</script>
+<!-- <script>
+    var owl = $('.owl-carousel');
+    owl.owlCarousel({
+        loop: true,
+        nav: true,
+        margin: 10,
+        responsive: {
+            0: {
+                items: 1
+            },
+            600: {
+                items: 3
+            },
+            960: {
+                items: 5
+            },
+            1200: {
+                items: 6
+            }
+        }
+    });
+    owl.on('mousewheel', '.owl-stage', function (e) {
+        if (e.deltaY > 0) {
+            owl.trigger('next.owl');
+        } else {
+            owl.trigger('prev.owl');
+        }
+        e.preventDefault();
+    });
+</script> -->
+
+<!-- 
+<script>
+    $('.custom1').owlCarousel({
+    animateOut: 'slideOutDown',
+    animateIn: 'flipInX',
+    items:1,
+    margin:30,
+    stagePadding:30,
+    smartSpeed:450
+}); -->
+</script>
+<script>
+var owl = $('.owl-carousel');
+owl.owlCarousel({
+    items:1,
+    loop:true,
+    margin:10,
+    autoplay:true,
+    autoplayTimeout:1000,
+    autoplayHoverPause:true
+});
+// $('.play').on('click',function(){
+//     owl.trigger('play.owl.autoplay',[1000])
+// })
+// $('.stop').on('click',function(){
+//     owl.trigger('stop.owl.autoplay')
+// })
+</script>
+</html>

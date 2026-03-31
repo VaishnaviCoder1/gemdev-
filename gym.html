@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gymer · fitness template</title>
+  <!-- Fonts (same as original demo vibe) -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome for clean menu icon + social (optional but used for hamburger) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- RESET & VARIABLES (dark athletic theme) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-dark: #0b0b0b;
+      --bg-card: #151515;
+      --text-light: #ffffff;
+      --text-muted: #aaaaaa;
+      --accent: #e31f2b;        /* bold red similar to gymer */
+      --accent-hover: #c91924;
+      --border-dim: #2a2a2a;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      width: min(1200px, 92%);
+      margin: 0 auto;
+    }
+
+    /* ----- TYPOGRAPHY & BADGES ----- */
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 2.8rem;
+      font-weight: 700;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+
+    /* ----- BUTTONS ----- */
+    .btn {
+      display: inline-block;
+      padding: 12px 32px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.25s ease;
+      border: 2px solid transparent;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: scale(1.05);
+    }
+
+    .btn-outline {
+      border: 2px solid var(--border-dim);
+      color: var(--text-light);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background-color: rgba(227, 31, 43, 0.1);
+    }
+
+    /* ----- HEADER (fixed, glassy on scroll) ----- */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: transparent;
+      transition: background 0.3s, padding 0.2s;
+      padding: 10px 0;
+    }
+
+    .site-header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Oswald', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--text-light);
+      text-decoration: none;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav {
+      display: flex;
+      gap: 36px;
+    }
+
+    .nav a {
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      color: var(--text-light);
+      transition: color 0.2s;
+      letter-spacing: 0.3px;
+    }
+
+    .nav a:hover {
+      color: var(--accent);
+    }
+
+    /* menu toggle (hidden on desktop) */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 2px solid rgba(255,255,255,0.3);
+      color: white;
+      font-size: 1.6rem;
+      padding: 6px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .menu-toggle:hover {
+      border-color: var(--accent);
+    }
+
+    /* join now button in header (same as nav) */
+    .header-join {
+      padding: 8px 24px;
+      background: var(--accent);
+      border-radius: 30px;
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .header-join:hover {
+      background: var(--accent-hover);
+    }
+
+    /* ----- HERO ----- */
+    .hero {
+      height: 100vh;
+      min-height: 700px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop') center center / cover no-repeat;
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      z-index: -1;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero-content h1 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 5rem;
+      font-weight: 800;
+      line-height: 1.1;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 30px;
+      max-width: 550px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* ----- ABOUT SECTION ----- */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-img img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 20px 30px rgba(0,0,0,0.5);
+    }
+
+    .about-list {
+      list-style: none;
+      margin: 30px 0;
+    }
+
+    .about-list li {
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-muted);
+    }
+
+    .about-list li i {
+      color: var(--accent);
+      width: 24px;
+      font-size: 1.2rem;
+    }
+
+    /* ----- SERVICES CARDS ----- */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      padding: 40px 30px;
+      border-radius: 24px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-bottom: 4px solid transparent;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-bottom-color: var(--accent);
+      box-shadow: 0 20px 25px -5px rgba(0,0,0,0.5);
+    }
+
+    .service-card i {
+      font-size: 3rem;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+    }
+
+    /* ----- CLASSES ----- */
+    .classes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .class-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 320px;
+    }
+
+    .class-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s;
+    }
+
+    .class-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .class-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, transparent 50%);
+      display: flex;
+      align-items: flex-end;
+      padding: 30px;
+    }
+
+    .class-overlay h3 {
+      color: white;
+      font-size: 2rem;
+      text-transform: uppercase;
+      transform: translateY(10px);
+      transition: 0.3s;
+    }
+
+    .class-card:hover .class-overlay h3 {
+      transform: translateY(0);
+      color: var(--accent);
+    }
+
+    /* ----- PRICING ----- */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .price-card {
+      background: var(--bg-card);
+      padding: 40px 30px;
+      border-radius: 30px;
+      text-align: center;
+      transition: 0.3s;
+      border: 2px solid transparent;
+    }
+
+    .price-card.featured {
+      border-color: var(--accent);
+      transform: scale(1.05);
+      background: #1a1a1a;
+    }
+
+    .price-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+
+    .price-card h2 {
+      font-size: 3.5rem;
+      font-family: 'Oswald', sans-serif;
+      color: var(--accent);
+      margin-bottom: 25px;
+    }
+
+    .price-card h2 span {
+      font-size: 1rem;
+      color: var(--text-muted);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .price-card .btn {
+      margin-top: 10px;
+      width: 100%;
+    }
+
+    /* ----- CONTACT ----- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+
+    .contact-info p {
+      font-size: 1.2rem;
+      margin: 25px 0;
+      color: var(--text-muted);
+    }
+
+    .contact-info i {
+      color: var(--accent);
+      width: 30px;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      background: #1e1e1e;
+      border: 2px solid #2a2a2a;
+      border-radius: 40px;
+      padding: 16px 24px;
+      color: white;
+      font-size: 1rem;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .contact-form textarea {
+      min-height: 140px;
+      resize: vertical;
+      border-radius: 30px;
+    }
+
+    .contact-form button {
+      border: none;
+      cursor: pointer;
+      align-self: flex-start;
+      padding: 14px 44px;
+      font-size: 1.1rem;
+    }
+
+    /* ----- FOOTER ----- */
+    .site-footer {
+      border-top: 2px solid var(--border-dim);
+      padding: 40px 0;
+      text-align: center;
+      color: var(--text-muted);
+    }
+
+    /* ----- RESPONSIVE & MOBILE MENU ----- */
+    @media (max-width: 1000px) {
+      h2 { font-size: 2.2rem; }
+      .hero-content h1 { font-size: 4rem; }
+      .services-grid, .classes-grid, .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 800px) {
+      .site-header .container {
+        flex-wrap: wrap;
+      }
+
+      .nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        background: #0f0f0f;
+        padding: 20px 0;
+        margin-top: 15px;
+        border-radius: 24px;
+        gap: 16px;
+        text-align: center;
+        border: 1px solid #2a2a2a;
+      }
+
+      .nav a {
+        font-size: 1.2rem;
+        padding: 8px;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+        order: 3;
+      }
+
+      .header-join {
+        order: 2;
+        margin-left: auto;
+        margin-right: 15px;
+      }
+
+      .site-header.nav-open .nav {
+        display: flex;
+      }
+
+      .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .services-grid, .classes-grid, .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .price-card.featured {
+        transform: scale(1);
+      }
+    }
+
+    @media (max-width: 550px) {
+      .hero-content h1 { font-size: 3rem; }
+      .hero-actions { flex-direction: column; }
+    }
+
+    /* scroll reveal base (will be overridden by js) */
+    .service-card, .price-card, .class-card {
+      transition: opacity 0.6s, transform 0.4s;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="mainHeader">
+    <div class="container">
+      <a href="#" class="logo"><span>GYM</span>ER</a>
+
+      <nav class="nav">
+        <a href="#hero">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#services">SERVICES</a>
+        <a href="#classes">CLASSES</a>
+        <a href="#pricing">PRICING</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <a href="#pricing" class="header-join">JOIN NOW</a>
+      <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">🔥 No pain no gain</span>
+          <h1>Build your body strong</h1>
+          <p>Premium fitness experience with professional trainers, modern equipment, and a motivating community.</p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">OUR SERVICES</a>
+            <a href="#contact" class="btn btn-outline">CONTACT US</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?q=80&w=1169&auto=format&fit=crop" alt="athlete training">
+        </div>
+        <div>
+          <span class="eyebrow">About us</span>
+          <h2>Welcome to our fitness center</h2>
+          <p style="font-size: 1.1rem; color: #ccc; margin: 20px 0;">We provide world‑class equipment, certified trainers, and a motivating environment to help you reach your goals.</p>
+          <ul class="about-list">
+            <li><i class="fas fa-dumbbell"></i> Modern & premium equipment</li>
+            <li><i class="fas fa-user-check"></i> Certified personal trainers</li>
+            <li><i class="fas fa-calendar-alt"></i> Flexible membership plans</li>
+            <li><i class="fas fa-heartbeat"></i> Nutrition & wellness coaching</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">LEARN MORE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What we offer</span>
+          <h2>Our services</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card"><i class="fas fa-dumbbell"></i><h3>Body building</h3><p>Build lean muscle with specialized programs.</p></div>
+          <div class="service-card"><i class="fas fa-heart"></i><h3>Cardio training</h3><p>Boost endurance & heart health.</p></div>
+          <div class="service-card"><i class="fas fa-apple-alt"></i><h3>Nutrition plans</h3><p>Personalized meal programs.</p></div>
+          <div class="service-card"><i class="fas fa-pray"></i><h3>Yoga & mobility</h3><p>Improve flexibility and balance.</p></div>
+          <div class="service-card"><i class="fas fa-user-friends"></i><h3>Personal training</h3><p>1-on-1 coaching.</p></div>
+          <div class="service-card"><i class="fas fa-chart-line"></i><h3>Body analysis</h3><p>Track progress metrics.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASSES -->
+    <section id="classes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Training sessions</span>
+          <h2>Popular classes</h2>
+        </div>
+        <div class="classes-grid">
+          <div class="class-card">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1170&auto=format&fit=crop" alt="weightlifting">
+            <div class="class-overlay"><h3>WEIGHT LIFTING</h3></div>
+          </div>
+          <div class="class-card">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1170&auto=format&fit=crop" alt="body building">
+            <div class="class-overlay"><h3>BODY BUILDING</h3></div>
+          </div>
+          <div class="class-card">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1220&auto=format&fit=crop" alt="yoga">
+            <div class="class-overlay"><h3>YOGA</h3></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Membership plans</span>
+          <h2>Choose your plan</h2>
+        </div>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3>BASIC</h3>
+            <h2>$29<span>/month</span></h2>
+            <a href="#" class="btn btn-outline">GET STARTED</a>
+          </div>
+          <div class="price-card featured">
+            <h3>STANDARD</h3>
+            <h2>$49<span>/month</span></h2>
+            <a href="#" class="btn btn-primary">JOIN NOW</a>
+          </div>
+          <div class="price-card">
+            <h3>PREMIUM</h3>
+            <h2>$79<span>/month</span></h2>
+            <a href="#" class="btn btn-outline">GET STARTED</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Get in touch</span>
+          <h2 style="margin-bottom: 20px;">Contact us</h2>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Fitness Ave, New York, NY</p>
+          <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+          <p><i class="fas fa-envelope"></i> hello@gymer.com</p>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Email Address" required>
+          <textarea placeholder="Your Message..."></textarea>
+          <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 GYMER · ALL RIGHTS RESERVED</p>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // ---------- STICKY HEADER (background change) ----------
+      const header = document.querySelector('.site-header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 60) {
+          header.style.background = '#0b0b0b';
+          header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.4)';
+        } else {
+          header.style.background = 'transparent';
+          header.style.boxShadow = 'none';
+        }
+      });
+
+      // ---------- MOBILE MENU TOGGLE ----------
+      const menuToggle = document.getElementById('menuToggle');
+      const nav = document.querySelector('.nav');
+      const headerEl = document.querySelector('.site-header');
+
+      if (menuToggle) {
+        menuToggle.addEventListener('click', (e) => {
+          e.stopPropagation();
+          headerEl.classList.toggle('nav-open');
+        });
+      }
+
+      // close menu when a nav link is clicked (mobile)
+      document.querySelectorAll('.nav a').forEach(link => {
+        link.addEventListener('click', () => {
+          headerEl.classList.remove('nav-open');
+        });
+      });
+
+      // ---------- SMOOTH SCROLL (for all anchor links) ----------
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const targetId = this.getAttribute('href');
+          if (targetId === '#') return;
+          const targetEl = document.querySelector(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            const offset = 90; // fixed header height + margin
+            const top = targetEl.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top, behavior: 'smooth' });
+          }
+        });
+      });
+
+      // ---------- SCROLL REVEAL (cards fade up) ----------
+      const cards = document.querySelectorAll('.service-card, .price-card, .class-card');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, { threshold: 0.15 });
+
+      cards.forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(24px)';
+        observer.observe(card);
+      });
+
+      // ---------- ACTIVE NAV HIGHLIGHT (optional) ----------
+      const sections = document.querySelectorAll('section[id]');
+      window.addEventListener('scroll', () => {
+        let current = '';
+        const scrollPos = window.scrollY + 100;
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop;
+          const sectionBottom = sectionTop + section.offsetHeight;
+          if (scrollPos >= sectionTop && scrollPos < sectionBottom) {
+            current = section.getAttribute('id');
+          }
+        });
+
+        document.querySelectorAll('.nav a').forEach(link => {
+          link.style.color = '';
+          if (link.getAttribute('href') === `#${current}`) {
+            link.style.color = 'var(--accent)';
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshCart</title>
+<style>
+    .fontt{
+        font-size: 26px;
+    }
+</style>
+
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- ================= HEADER TOP ================= -->
+<div class="border-bottom">
+  <div class="container py-3">
+    <div class="row align-items-center">
+
+      <!-- Logo -->
+      <div class="col-lg-2 col-6">
+        <h4 class="fw-bold text-success mb-0">
+          <i class="bi bi-cart3"></i> FreshCart
+        </h4>
+      </div>
+
+      <!-- Search -->
+      <div class="col-lg-6 d-none d-lg-block">
+        <div class="input-group">
+          <input type="text" class="form-control" placeholder="Search for products">
+          <button class="btn btn-outline-secondary">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Icons -->
+      <div class="col-lg-4 col-6 text-end">
+        <button class="btn btn-outline-secondary me-2">
+          <i class="bi bi-geo-alt"></i> Location
+        </button>
+
+        <i class="bi bi-heart fs-5 me-3 position-relative">
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">5</span>
+        </i>
+
+        <i class="bi bi-person fs-5 me-3"></i>
+
+        <i class="bi bi-bag fs-5 position-relative">
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">0</span>
+        </i>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg bg-white border-bottom">
+  <div class="container">
+
+    <button class="btn btn-success me-3">
+      <i class="bi bi-grid"></i> All Departments
+    </button>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Dropdown Menu</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another Action</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#">Mega menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Dashboard</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="py-5">
+  <div class="container">
+
+    <div class="rounded-4 overflow-hidden position-relative"
+         style="background: url('freshimg/slider-2.jpg') center center / cover no-repeat; min-height: 599px;">
+
+      <div class="row align-items-center h-100 p-5">
+
+        <!-- Left Content -->
+        <div class="col-lg-6 text-dark" style="    margin-top: 70px;">
+
+          <span class="badge bg-warning text-dark mb-3">
+            Free Shipping - orders over $100
+          </span>
+
+          <h1 class="fw-bold display-5">
+            Free Shipping on <br>
+            orders over <span class="text-success">$100</span>
+          </h1>
+
+          <p class="text-muted mt-3">
+            Free Shipping to First-Time Customers Only,
+            After promotions and discounts are applied.
+          </p>
+
+          <button class="btn btn-dark mt-3">
+            Shop Now →
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- ================= page-2 ================= -->
+ <section class="py-5">
+  <div class="container">
+
+    <!-- Section Title -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="fw-bold">Featured Categories</h2>
+
+      <div>
+        <button class="btn btn-light rounded-circle shadow-sm me-2"
+          data-bs-target="#categoryCarousel" data-bs-slide="prev">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+
+        <button class="btn btn-light rounded-circle shadow-sm"
+          data-bs-target="#categoryCarousel" data-bs-slide="next">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Carousel -->
+    <div id="categoryCarousel" class="carousel slide" data-bs-ride="carousel">
+
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row g-4">
+
+            <div class=" col-12 col">
+              <div class="card text-center p-4">
+                <img src="freshimg/category-atta-rice-dal.jpg" class="mx-auto mb-3" width="100">
+                <h6>Snack & Munchies</h6>
+              </div>
+            </div>
+
+            <div class="col-12 col">
+              <div class="card text-center p-4">
+                <img src="freshimg/category-baby-care.jpg" class="mx-auto mb-3" width="100">
+                <h6>Bakery & Biscuits</h6>
+              </div>
+            </div>
+
+            <div class="col-12 col">
+              <div class="card text-center p-4">
+                <img src="freshimg/category-chicken-meat-fish.jpg" class="mx-auto mb-3" width="100">
+                <h6>Instant Food</h6>
+              </div>
+            </div>
+
+            <div class="col-12 col">
+              <div class="card text-center p-4">
+                <img src="freshimg/category-cleaning-essentials.jpg" class="mx-auto mb-3" width="100">
+                <h6>Tea & Drinks</h6>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card text-center p-4">
+                <img src="https://via.placeholder.com/120" class="mx-auto mb-3" width="100">
+                <h6>Rice & Dal</h6>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card text-center p-4">
+                <img src="https://via.placeholder.com/120" class="mx-auto mb-3" width="100">
+                <h6>Baby Care</h6>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="row g-4">
+
+            <div class="col">
+              <div class="card text-center p-4">
+                <img src="https://via.placeholder.com/120" class="mx-auto mb-3" width="100">
+                <h6>Personal Care</h6>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card text-center p-4">
+                <img src="https://via.placeholder.com/120" class="mx-auto mb-3" width="100">
+                <h6>Cleaning</h6>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card text-center p-4">
+                <img src="https://via.placeholder.com/120" class="mx-auto mb-3" width="100">
+                <h6>Pet Care</h6>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card text-center p-4">
+                <img src="https://via.placeholder.com/120" class="mx-auto mb-3" width="100">
+                <h6>Vegetables</h6>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card text-center p-4">
+                <img src="https://via.placeholder.com/120" class="mx-auto mb-3" width="100">
+                <h6>Fruits</h6>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card text-center p-4">
+                <img src="https://via.placeholder.com/120" class="mx-auto mb-3" width="100">
+                <h6>Meat</h6>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-------page-3------->
+<section class="py-5">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- Left Banner -->
+      <div class="col-lg-6">
+        <div class="card border-0 rounded-4 text-white overflow-hidden"
+             style="background: url('freshimg/grocery-banner.png') center/cover no-repeat; min-height: 220px;">
+
+          <div class="card-body d-flex flex-column justify-content-center h-100 p-5 bg-dark bg-opacity-25">
+
+            <h2 class="fw-bold font">Fruits & Vegetables</h2>
+            <p class="mb-4">Get Upto <strong>30% Off</strong></p>
+            <button class="btn btn-dark px-4" style="width: 126px;">Shop Now</button>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Banner -->
+      <div class="col-lg-6">
+        <div class="card border-0 rounded-4 text-white overflow-hidden"
+             style="background: url('freshimg/grocery-banner-2.jpg') center/cover no-repeat; min-height: 220px;">
+
+          <div class="card-body d-flex flex-column justify-content-center h-100 p-5 bg-dark bg-opacity-25">
+
+            <h2 class="fw-bold font">Freshly Baked Buns</h2>
+            <p class="mb-4">Get Upto <strong>25% Off</strong></p>
+            <button class="btn btn-dark px-4" style="width: 126px;">Shop Now</button>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
+<!------item page------>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Popular Products</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<section class="py-5">
+  <div class="container">
+
+    <h2 class="fw-bold mb-4">Popular Products</h2>
+
+    <!-- 5 Boxes Row -->
+    <div class="row g-4 justify-content-between">
+
+      <!-- Card 1 -->
+      <div class="col-auto">
+        <div class="card p-3 position-relative" style="width:242px; height:363px;">
+          <span class="badge bg-danger position-absolute top-0 start-0 m-3">Sale</span>
+
+          <img src="https://via.placeholder.com/150"
+               class="mx-auto d-block my-3" height="120">
+
+          <small class="text-muted">Snack & Munchies</small>
+          <h6 class="fw-semibold mt-1">Haldiram's Sev Bhujia</h6>
+
+          <div class="text-warning small">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+            <span class="text-muted ms-2">4.5 (149)</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mt-auto">
+            <div>
+              <span class="fw-bold">$18</span>
+              <span class="text-muted text-decoration-line-through ms-2">$24</span>
+            </div>
+            <button class="btn btn-success btn-sm">
+              <i class="bi bi-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-auto">
+        <div class="card p-3 position-relative" style="width:242px; height:363px;">
+          <span class="badge bg-success position-absolute top-0 start-0 m-3">14%</span>
+
+          <img src="https://via.placeholder.com/150"
+               class="mx-auto d-block my-3" height="120">
+
+          <small class="text-muted">Bakery & Biscuits</small>
+          <h6 class="fw-semibold mt-1">NutriChoice Digestive</h6>
+
+          <div class="text-warning small">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+            <span class="text-muted ms-2">4.5 (25)</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mt-auto">
+            <span class="fw-bold">$24</span>
+            <button class="btn btn-success btn-sm">
+              <i class="bi bi-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-auto">
+        <div class="card p-3 position-relative" style="width:242px; height:363px;">
+
+          <img src="https://via.placeholder.com/150"
+               class="mx-auto d-block my-3" height="120">
+
+          <small class="text-muted">Bakery & Biscuits</small>
+          <h6 class="fw-semibold mt-1">Cadbury 5 Star Chocolate</h6>
+
+          <div class="text-warning small">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <span class="text-muted ms-2">5 (469)</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mt-auto">
+            <div>
+              <span class="fw-bold">$32</span>
+              <span class="text-muted text-decoration-line-through ms-2">$35</span>
+            </div>
+            <button class="btn btn-success btn-sm">
+              <i class="bi bi-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-auto">
+        <div class="card p-3 position-relative" style="width:242px; height:363px;">
+          <span class="badge bg-danger position-absolute top-0 start-0 m-3">Hot</span>
+
+          <img src="https://via.placeholder.com/150"
+               class="mx-auto d-block my-3" height="120">
+
+          <small class="text-muted">Snack & Munchies</small>
+          <h6 class="fw-semibold mt-1">Onion Flavour Potato</h6>
+
+          <div class="text-warning small">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+            <i class="bi bi-star"></i>
+            <span class="text-muted ms-2">3.5 (456)</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mt-auto">
+            <div>
+              <span class="fw-bold">$3</span>
+              <span class="text-muted text-decoration-line-through ms-2">$5</span>
+            </div>
+            <button class="btn btn-success btn-sm">
+              <i class="bi bi-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-auto">
+        <div class="card p-3 position-relative" style="width:242px; height:363px;">
+
+          <img src="https://via.placeholder.com/150"
+               class="mx-auto d-block my-3" height="120">
+
+          <small class="text-muted">Instant Food</small>
+          <h6 class="fw-semibold mt-1">Salted Instant Popcorn</h6>
+
+          <div class="text-warning small">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+            <span class="text-muted ms-2">4.5 (39)</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mt-auto">
+            <div>
+              <span class="fw-bold">$13</span>
+              <span class="text-muted text-decoration-line-through ms-2">$18</span>
+            </div>
+            <button class="btn btn-success btn-sm">
+              <i class="bi bi-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login With Elixir</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("img/header-5.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+.login-box{
+    width:420px;
+    background:#ffffff;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    margin-bottom:25px;
+    color:#2d3e5e;
+}
+
+.login-box h2{
+    margin-bottom:25px;
+    color:#2d3e5e;
+    letter-spacing:1px;
+}
+
+.input-group{
+    margin-bottom:20px;
+    text-align:left;
+}
+
+.input-group input{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #ddd;
+    border-radius:5px;
+    font-size:14px;
+    outline:none;
+    transition:0.3s;
+}
+
+.input-group input:focus{
+    border-color:#2d3e5e;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+.options input{
+    margin-right:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#2d3e5e;
+    color:#fff;
+    font-size:15px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1f2c45;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <div class="logo">Elixir</div>
+
+    <h2>LOGIN WITH ELIXIR</h2>
+
+    <form>
+        <div class="input-group">
+            <input type="text" placeholder="Email or username" required>
+        </div>
+
+        <div class="input-group">
+            <input type="password" placeholder="Password" required>
+        </div>
+
+        <div class="options">
+            <label>
+                <input type="checkbox"> Remember Me
+            </label>
+        </div>
+
+        <button type="submit">Login</button>
+    </form>
+
+</div>
+
+</body>
+</html>
